@@ -1,0 +1,1 @@
+Will keep all the mood boards, references, and external resources we are using here for ease of use and it won't clutter discord.
